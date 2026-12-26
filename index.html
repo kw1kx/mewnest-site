@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="ru"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MewNest — магазин привилегий</title>
+<link rel="icon" href="cat.svg"><link rel="stylesheet" href="style.css">
+<script defer src="icons.js"></script><script defer src="shop.js"></script></head>
+<body>
+<header><div class="wrap bar">
+<a class="brand" href="./"><img src="cat.svg" alt="">MewNest</a>
+<nav><a href="#shop">Магазин</a><button data-page="play">Как играть</button><button data-page="rules">Правила</button><a href="#help">Помощь</a></nav>
+<button class="copy" data-copy="mewnest.fun">mewnest.fun <i data-icon="copy"></i></button>
+<button class="burger" aria-label="Меню" aria-expanded="false"><i data-icon="menu"></i></button>
+</div></header>
+<main class="wrap">
+<section class="hero"><div class="petals" aria-hidden="true"></div>
+<div class="intro"><h1>Mew<span>Nest</span></h1>
+<p>Уютное выживание в Minecraft</p>
+<button class="start" data-page="play"><i data-icon="play"></i>Начать играть</button>
+</div></section>
+<section id="shop">
+<div class="row"><h2>Привилегии</h2><div class="switch" role="group" aria-label="Срок привилегии"><button aria-pressed="true">30 дней</button><button aria-pressed="false">Навсегда</button></div></div>
+<div class="cards"></div>
+</section>
+<section id="help"><h2>Частые вопросы</h2>
+<details><summary>Как выбрать привилегию?</summary><p>Нажми на карточку, чтобы посмотреть команды и пример ранга в чате. Переключатель над карточками меняет срок и цену сразу для всех трёх рангов.</p></details>
+<details><summary>Какой ник указать?</summary><p>Укажи свой игровой ник с тем же регистром букв, что и при входе на MewNest. Пароль от игры вводить не нужно.</p></details>
+<details><summary>Можно ли уже купить ранг?</summary><p>Магазин работает в режиме предпросмотра. Цены пробные, оплата и автоматическая выдача рангов пока отключены.</p></details>
+</section>
+</main>
+<footer class="wrap"><b>MewNest</b><span>Независимый сервер Minecraft Java Edition</span><button data-page="rules">Правила сервера</button></footer>
+<dialog aria-labelledby="modalHeading"><button class="close" aria-label="Закрыть" data-close><i data-icon="x"></i></button><div id="view"></div></dialog>
+<div id="toast" role="status"></div>
+</body></html>
+
